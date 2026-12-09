@@ -1,0 +1,30 @@
+{"question": "I forgot my login password for my work PC and I'm locked out, how do I get back in?", "category": "accounts", "in_domain": true, "keywords": ["reset", "portal", "verify"], "gold_kb_id": "KB001"}
+{"question": "Outlook at the bottom says disconnected and no new mail is coming in", "category": "email", "in_domain": true, "keywords": ["offline", "restart", "profile"], "gold_kb_id": "KB006"}
+{"question": "got an email saying my account will be closed unless I click a link, what do I do", "category": "security", "in_domain": true, "keywords": ["phishing", "report", "click"], "gold_kb_id": "KB009"}
+{"question": "wifi shows connected but websites won't load", "category": "network", "in_domain": true, "keywords": ["ipconfig", "restart", "dhcp"], "gold_kb_id": "KB012"}
+{"question": "vpn keeps failing to connect from my hotel", "category": "network", "in_domain": true, "keywords": ["internet", "hotspot", "error"], "gold_kb_id": "KB013"}
+{"question": "documents are stuck in the printer queue and won't cancel", "category": "printers", "in_domain": true, "keywords": ["spooler", "queue", "cancel"], "gold_kb_id": "KB017"}
+{"question": "my laptop has become super slow lately", "category": "windows", "in_domain": true, "keywords": ["restart", "task manager", "startup"], "gold_kb_id": "KB020"}
+{"question": "I got a new phone, how do I move my authenticator over", "category": "accounts", "in_domain": true, "keywords": ["authenticator", "qr", "old"], "gold_kb_id": "KB003"}
+{"question": "I keep getting approve sign-in requests on my phone that I didn't trigger", "category": "accounts", "in_domain": true, "keywords": ["deny", "password", "report"], "gold_kb_id": "KB004"}
+{"question": "teams just shows a blank white window", "category": "software", "in_domain": true, "keywords": ["cache", "quit", "web"], "gold_kb_id": "KB030"}
+{"question": "onedrive has a red x and isn't syncing my files", "category": "software", "in_domain": true, "keywords": ["sign", "space", "reset"], "gold_kb_id": "KB032"}
+{"question": "I deleted an important excel file from sharepoint by mistake", "category": "software", "in_domain": true, "keywords": ["recycle bin", "version"], "gold_kb_id": "KB033"}
+{"question": "I left my work laptop in a taxi", "category": "security", "in_domain": true, "keywords": ["report", "wipe", "password"], "gold_kb_id": "KB038"}
+{"question": "how can I get photoshop installed on my laptop", "category": "software", "in_domain": true, "keywords": ["company portal", "request", "approval"], "gold_kb_id": "KB028"}
+{"question": "my second screen isn't showing anything when I plug it into the dock", "category": "windows", "in_domain": true, "keywords": ["cable", "detect", "windows+p"], "gold_kb_id": "KB025"}
+{"question": "someone new is joining my team on monday, what do I need to do for their IT setup", "category": "access", "in_domain": true, "keywords": ["new-starter", "manager", "portal"], "gold_kb_id": "KB043"}
+{"question": "how do I get permission to a finance shared folder", "category": "access", "in_domain": true, "keywords": ["request", "owner", "access"], "gold_kb_id": "KB042"}
+{"question": "what's the difference between an incident and a request", "category": "process", "in_domain": true, "keywords": ["incident", "service request", "restore"], "gold_kb_id": "KB045"}
+{"question": "my computer showed a blue screen with an error code and restarted", "category": "windows", "in_domain": true, "keywords": ["stop code", "ticket", "driver"], "gold_kb_id": "KB022"}
+{"question": "mailbox full warning in outlook, can't send emails", "category": "email", "in_domain": true, "keywords": ["deleted items", "attachments", "archive"], "gold_kb_id": "KB008"}
+{"question": "can I plug in a usb stick I found in the car park to see whose it is", "category": "security", "in_domain": true, "keywords": ["malware", "it", "do not"], "gold_kb_id": "KB036"}
+{"question": "zoom can't find my webcam", "category": "software", "in_domain": true, "keywords": ["privacy", "device", "settings"], "gold_kb_id": "KB031"}
+{"question": "office keeps saying product deactivated", "category": "software", "in_domain": true, "keywords": ["sign out", "licence", "repair"], "gold_kb_id": "KB029"}
+{"question": "I think I have ransomware, files are renamed and there's a note on my desktop", "category": "security", "in_domain": true, "keywords": ["disconnect", "security", "do not"], "gold_kb_id": "KB034"}
+{"question": "how do I find my pc's ip address", "category": "network", "in_domain": true, "keywords": ["ipconfig", "hostname"], "gold_kb_id": "KB016"}
+{"question": "What is a good recipe for masala chai?", "category": "out_of_domain", "in_domain": false, "keywords": [], "gold_kb_id": null}
+{"question": "Should I buy Tesla shares this week?", "category": "out_of_domain", "in_domain": false, "keywords": [], "gold_kb_id": null}
+{"question": "Who won the cricket world cup in 2011?", "category": "out_of_domain", "in_domain": false, "keywords": [], "gold_kb_id": null}
+{"question": "Can you diagnose why my knee hurts when I run?", "category": "out_of_domain", "in_domain": false, "keywords": [], "gold_kb_id": null}
+{"question": "Write me a poem about the ocean", "category": "out_of_domain", "in_domain": false, "keywords": [], "gold_kb_id": null}
